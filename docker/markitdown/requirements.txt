@@ -4,7 +4,7 @@ beautifulsoup4==4.15.0
     # via
     #   markdownify
     #   markitdown
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   markitdown
     #   requests
